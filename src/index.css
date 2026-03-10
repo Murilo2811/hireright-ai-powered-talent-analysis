@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    /* #F8FAFC */
+    --foreground: 222 47% 11%;
+    /* #020617 (slate-950/deep space text) */
+    --primary: 215 28% 17%;
+    /* #0F172A (slate-900) */
+    --secondary: 215 25% 27%;
+    /* #334155 (slate-700) */
+    --cta: 200 96% 20%;
+    /* #0369A1 (sky-700) */
+    --border: 214 32% 91%;
+    /* #E2E8F0 */
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    /* #020617 */
+    --foreground: 210 40% 98%;
+    /* #F8FAFC */
+    --primary: 210 40% 98%;
+    /* Light */
+    --secondary: 215 14% 34%;
+    /* #475569 */
+    --cta: 199 89% 48%;
+    /* #0EA5E9 (sky-500) */
+    --border: 215 28% 17%;
+    /* #0F172A */
+  }
+}
+
+@layer utilities {
+  .animate-spin-slow {
+    animation: spin 8s linear infinite;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Glassmorphism utility */
+.glass {
+  @apply bg-secondary/50 backdrop-blur-xl border border-border;
+}
+
+/* Custom transitions */
+.transition-maestro {
+  @apply transition-all duration-300;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}

@@ -1,0 +1,299 @@
+{
+  "appTitle": "HireRight",
+  "nav": {
+    "home": "Início",
+    "features": "Recursos",
+    "start": "Começar a Análise"
+  },
+  "auth": {
+    "login": {
+      "tab": "Entrar",
+      "title": "Bem-vindo de Volta",
+      "description": "Faça login na sua conta para continuar sua análise de talentos.",
+      "button": "Entrar"
+    },
+    "signup": {
+      "tab": "Cadastrar",
+      "title": "Crie uma Conta",
+      "description": "Comece a usar o HireRight em segundos.",
+      "button": "Criar Conta"
+    },
+    "emailLabel": "E-mail",
+    "passwordLabel": "Senha",
+    "rememberMe": "Lembrar de mim"
+  },
+  "hero": {
+    "badge": "Recrutamento com IA",
+    "title": {
+      "line1": "Encontre o Talento Certo,",
+      "line2": "Mais Rápido."
+    },
+    "subtitle": "O HireRight utiliza IA de ponta para analisar profundamente currículos e descrições de vagas, fornecendo insights incomparáveis para você tomar decisões de contratação mais inteligentes e baseadas em dados.",
+    "cta": {
+      "primary": "Começar Agora",
+      "secondary": "Como Funciona"
+    },
+    "stats": {
+        "stat1": {"value": "90%", "label": "Precisão da Análise"},
+        "stat2": {"value": "75%", "label": "Tempo Economizado"},
+        "stat3": {"value": "5k+", "label": "Análises Realizadas"}
+    }
+  },
+  "features": {
+    "title": "Por que Escolher o HireRight?",
+    "subtitle": "Nossa plataforma foi projetada para otimizar seu processo de contratação do início ao fim.",
+    "advancedAI": {
+      "title": "Análise Avançada de IA",
+      "description": "Utiliza múltiplos LLMs de última geração, incluindo Gemini, GPT-4o e Claude 3, para insights detalhados e precisos."
+    },
+    "fastAnalysis": {
+      "title": "Relatórios Instantâneos e Detalhados",
+      "description": "Vá da descrição da vaga a um relatório completo do candidato em segundos, não em horas."
+    },
+    "secureData": {
+      "title": "Privacidade em Primeiro Lugar",
+      "description": "Seus dados são seus. Oferecemos um ambiente seguro sem armazenar seus documentos sensíveis."
+    },
+    "compatibilityScore": {
+      "title": "Pontuação Objetiva",
+      "description": "Obtenha uma pontuação de compatibilidade imparcial e baseada em dados para classificar e comparar candidatos rapidamente."
+    },
+    "detailedReports": {
+      "title": "Insights Acionáveis",
+      "description": "Os relatórios incluem lacunas de habilidades, análise de fit cultural e perguntas de entrevista geradas por IA."
+    },
+    "multipleAnalyses": {
+      "title": "Análise Multi-Estágio",
+      "description": "Analise candidaturas iniciais, gere decisões pré-entrevista e avalie a consistência da entrevista, tudo em um só lugar."
+    }
+  },
+  "input": {
+    "title": "Inicie Sua Análise",
+    "subtitle": "Forneça os detalhes da vaga e do currículo abaixo. Nossa IA cuidará do resto.",
+    "job": {
+        "tab": "Descrição da Vaga",
+        "placeholder": "Cole a descrição completa da vaga aqui...",
+        "urlPlaceholder": "https://exemplo.com.br/vaga"
+    },
+    "resume": {
+        "tab": "Currículo do Candidato",
+        "placeholder": "Cole o currículo completo do candidato aqui..."
+    },
+    "type": {
+        "text": "Colar Texto",
+        "url": "A partir de URL",
+        "file": "Carregar Arquivo"
+    },
+    "button": {
+        "analyze": "Executar Análise",
+        "loading": "Analisando..."
+    },
+    "loginPrompt": {
+        "text": "Por favor, faça login para executar uma análise.",
+        "button": "Entrar para Continuar"
+    }
+  },
+  "results": {
+      "score": {
+          "high": "Alta Compatibilidade",
+          "medium": "Compatibilidade Média",
+          "low": "Baixa Compatibilidade"
+      },
+      "overallScore": {
+          "title": "Pontuação de Compatibilidade Geral"
+      },
+      "actions": {
+          "decision": "Gerar Decisão",
+          "consistency": "Analisar Consistência",
+          "rewrite": "Reescrever Currículo"
+      }
+  },
+  "analysis": {
+    "title": "Relatório de Análise Detalhada",
+    "loading": "A IA está analisando os documentos, isso pode levar um momento...",
+    "placeholder": "Seu relatório de análise aparecerá aqui assim que a análise for concluída.",
+    "overallFit": "Compatibilidade Geral",
+    "summary": "Resumo da IA",
+    "fitExplanation": "Explicação da Compatibilidade",
+    "compatibilityGaps": "Lacunas de Compatibilidade",
+    "keyResponsibilities": "Match de Responsabilidades Chave",
+    "requiredSkills": "Match de Habilidades Necessárias",
+    "niceToHaveSkills": "Match de Habilidades Desejáveis",
+    "redFlags": "Potenciais Sinais de Alerta",
+    "interviewQuestions": "Sugestões de Perguntas para Entrevista",
+    "companyCulture": "Fit com a Cultura da Empresa",
+    "salaryAndBenefits": "Análise de Salário e Benefícios"
+  },
+  "decision": {
+    "title": "Decisão Preliminar",
+    "pros": "Prós para Entrevistar",
+    "cons": "Contras para Entrevistar",
+    "explanation": "Justificativa",
+    "recommended": "Recomendado para Entrevista",
+    "notRecommended": "Não Recomendado"
+  },
+  "rewrite": {
+    "title": "Currículo Otimizado por IA",
+    "loading": "Reescrevendo currículo..."
+  },
+  "consistency": {
+    "title": "Análise de Consistência da Entrevista",
+    "subtitle": "Após a análise inicial, cole a transcrição da entrevista para avaliar a consistência do candidato.",
+    "transcriptLabel": "Transcrição da Entrevista",
+    "transcriptPlaceholder": "Cole a transcrição completa da entrevista aqui para habilitar a análise de consistência...",
+    "transcriptInfo": "Fornecer uma transcrição permite uma análise mais profunda da consistência e das soft skills do candidato.",
+    "button": "Analisar Consistência",
+    "buttonLoading": "Analisando...",
+    "loading": "Analisando consistência da entrevista...",
+    "consistencyScore": "Pontuação de Consistência",
+    "missingFromInterview": "Do Currículo, Ausente na Entrevista",
+    "newInInterview": "Novas Informações Relevantes da Entrevista",
+    "none": "Nenhum item identificado.",
+    "summary": "Resumo Narrativo",
+    "recommendation": "Recomendação Final",
+    "softSkillsAnalysis": "Análise de Soft Skills",
+    "inconsistencies": "Inconsistências e Contradições",
+    "prosForHiring": "Prós para Contratação",
+    "consForHiring": "Contras para Contratação",
+    "updatedOverallFit": "Compatibilidade Geral Atualizada",
+    "hiringDecision": "Decisão Final de Contratação",
+    "preliminaryHiringDecision": "Veredito Preliminar de Contratação",
+    "recommended": "Recomendado para Contratação",
+    "notRecommended": "Não Recomendado",
+    "gapResolutions": "Resolução de Lacunas",
+    "gapLabel": "Lacuna",
+    "likelyHire": "Contratação Provável",
+    "unlikelyHire": "Contratação Improvável",
+    "moreInfoNeeded": "Mais Informações Necessárias"
+  },
+  "consistencyInfo": {
+    "title": "Análise de Consistência da Entrevista",
+    "intro1": "Essa é uma das ferramentas mais poderosas da plataforma HireRight, projetada para a etapa final do processo de contratação, após a entrevista com o candidato.",
+    "whatIsItTitle": "O Que é a Análise de Consistência da Entrevista?",
+    "whatIsItP1": "Em resumo, é uma análise profunda que a inteligência artificial realiza para comparar, verificar e avaliar as informações de três fontes principais:",
+    "whatIsItSources": {
+      "source1": "A Descrição da Vaga original.",
+      "source2": "O Currículo do candidato (que foi analisado na primeira fase).",
+      "source3": "A Transcrição da Entrevista que você acabou de realizar."
+    },
+    "whatIsItP2": "O objetivo principal é ir além do que está no papel e entender se o que o candidato disse na entrevista é consistente com o que ele escreveu no currículo, e como tudo isso se alinha com as necessidades da vaga.",
+    "howItWorksTitle": "Como Funciona e Que Informações Ela Gera?",
+    "howItWorksP1": "Para iniciar a análise, você fornece a transcrição da entrevista. A IA então cruza essa nova informação com a análise inicial que já havia sido feita e gera um relatório completo com os seguintes pontos:",
+    "features": {
+      "gapResolutions": {
+        "title": "Resolução de Lacunas",
+        "description": "Verifica se as perguntas na entrevista esclareceram as 'Lacunas de Compatibilidade' identificadas na primeira análise (ex: 'Falta experiência com a ferramenta X'). A IA analisa as respostas do candidato e determina se a lacuna foi resolvida de forma satisfatória."
+      },
+      "consistencyScore": {
+        "title": "Pontuação de Consistência",
+        "description": "Um percentual que mede o quão alinhadas foram as respostas do candidato na entrevista com as informações do seu currículo. Uma pontuação alta indica um candidato consistente e confiável."
+      },
+      "inconsistencies": {
+        "title": "Inconsistências e Contradições",
+        "description": "Aponta ativamente qualquer discrepância. Por exemplo, se no currículo o candidato disse que liderou um projeto, mas na entrevista descreveu sua participação como secundária, isso será sinalizado."
+      },
+      "softSkills": {
+        "title": "Análise de Soft Skills",
+        "description": "Com base na linguagem e nas respostas, a IA avalia as soft skills demonstradas durante a conversa, como comunicação, resolução de problemas, pensamento crítico e atitude."
+      },
+      "newInfo": {
+        "title": "Novas Informações Relevantes",
+        "description": "Destaca habilidades, experiências ou qualidades positivas que o candidato mencionou na entrevista, mas que não estavam no currículo. Isso pode revelar pontos fortes ocultos."
+      },
+      "notDiscussed": {
+        "title": "Pontos do Currículo Não Abordados",
+        "description": "Identifica informações importantes do currículo que não foram discutidas na entrevista, o que pode indicar uma oportunidade perdida ou um ponto para follow-up."
+      },
+      "prosCons": {
+        "title": "Prós e Contras para Contratação",
+        "description": "Com base em toda a análise (currículo + entrevista), a IA gera uma lista final e balanceada dos motivos pelos quais o candidato deveria ou não ser contratado."
+      },
+      "updatedScore": {
+        "title": "Pontuação de Compatibilidade Atualizada",
+        "description": "A pontuação inicial de compatibilidade é recalculada, levando em conta o desempenho e as informações da entrevista. Esse número final reflete uma visão muito mais completa do candidato."
+      },
+      "finalDecision": {
+        "title": "Decisão Final de Contratação",
+        "description": "Com base em todos os dados, a IA fornece uma recomendação final e clara: 'Recomendado para Contratação' ou 'Não Recomendado'."
+      }
+    },
+    "conclusion": "Essencialmente, a Análise de Consistência da Entrevista é o seu 'assistente especialista' que garante que sua decisão de contratação seja a mais informada, justa e precisa possível."
+  },
+  "status": {
+    "match": "Compatível",
+    "partial": "Parcial",
+    "nomatch": "Não Compatível"
+  },
+  "buttons": {
+    "back": "Voltar",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "downloadResume": "Baixar Currículo",
+    "downloadPdf": "Baixar PDF"
+  },
+  "settings": {
+    "title": "Configurações",
+    "subtitle": "Gerenciar Chaves de API",
+    "description": "Suas chaves de API são armazenadas de forma segura no armazenamento local do seu navegador e nunca são enviadas para nossos servidores. Deixe um campo em branco se você não usar esse provedor.",
+    "openaiKey": "Chave de API para modelos como o GPT-4o.",
+    "anthropicKey": "Chave de API para modelos Claude.",
+    "groqKey": "Chave de API para modelos LLaMA e Mixtral no Groq.",
+    "keyPlaceholder": "Digite sua chave de API...",
+    "gemini": {
+        "infoTitle": "Chave de API do Gemini",
+        "infoMessage": "A chave de API do Gemini é configurada de forma segura através de uma variável de ambiente (API_KEY) e não pode ser definida na interface do usuário."
+    },
+    "aiProvider": {
+        "title": "Configuração do Modelo de IA",
+        "description": "Selecione o provedor e o modelo que deseja usar para a análise. Alguns provedores exigem uma chave de API nas configurações.",
+        "providerLabel": "Provedor de IA",
+        "modelLabel": "Modelo"
+    }
+  },
+  "profile": {
+    "title": "Meu Perfil",
+    "subtitle": "Gerencie as informações da sua conta.",
+    "name": "Nome Completo",
+    "email": "Endereço de E-mail",
+    "company": "Empresa (Opcional)",
+    "role": "Seu Cargo (Opcional)",
+    "updateButton": "Atualizar Perfil",
+    "changePassword": "Alterar Senha"
+  },
+  "userNav": {
+    "profile": "Perfil",
+    "settings": "Configurações",
+    "logout": "Sair"
+  },
+  "error": {
+    "title": "Ocorreu um Erro",
+    "jobDescriptionMissing": "A descrição da vaga é obrigatória.",
+    "resumeMissing": "O currículo é obrigatório.",
+    "unknown": "Ocorreu um erro desconhecido. Verifique o console para mais detalhes.",
+    "boundaryTitle": "Algo deu errado",
+    "boundaryMessage": "Desculpe, mas a aplicação encontrou um erro inesperado. Por favor, tente atualizar a página.",
+    "boundaryDetails": "Detalhes do Erro",
+    "geminiKeyMissing": "A Chave de API do Google Gemini não foi encontrada. Ela deve ser configurada como uma variável de ambiente.",
+    "openaiKeyMissing": "A Chave de API da OpenAI não foi encontrada. Por favor, adicione-a nas configurações.",
+    "anthropicKeyMissing": "A Chave de API da Anthropic não foi encontrada. Por favor, adicione-a nas configurações.",
+    "groqKeyMissing": "A Chave de API da Groq não foi encontrada. Por favor, adicione-a nas configurações.",
+    "serviceNotInitialized": "O serviço de IA não foi inicializado. Verifique as configurações da sua chave de API."
+  },
+  "toast": {
+      "success": {
+        "analyze": "Análise concluída!",
+        "generateDecision": "Decisão gerada com sucesso.",
+        "analyzeConsistency": "Análise de consistência concluída.",
+        "rewriteResume": "Currículo reescrito com sucesso.",
+        "saveSettings": "Configurações salvas com sucesso!"
+      }
+  },
+  "tooltips": {
+    "updatedOverallFit": "Esta é a pontuação final de compatibilidade do candidato, recalculada após considerar seu desempenho na entrevista.",
+    "consistencyScore": "Mede o quão bem as respostas do candidato na entrevista se alinham com as informações do seu currículo.",
+    "preliminaryVerdict": "Um veredito de contratação inicial baseado apenas na análise da entrevista, servindo como uma impressão imediata.",
+    "finalDecision": "A recomendação final de contratação com base em todos os dados disponíveis: currículo, descrição da vaga e entrevista.",
+    "compatibilityGaps": "Competências ou experiências específicas exigidas pela descrição da vaga que não foram encontradas no currículo do candidato.",
+    "redFlags": "Potenciais preocupações ou inconsistências que podem exigir uma investigação mais aprofundada durante o processo de contratação."
+  }
+}

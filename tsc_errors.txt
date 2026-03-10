@@ -1,0 +1,4 @@
+src/services/geminiService.ts(124,35): error TS18048: 'response.text' is possibly 'undefined'.
+src/services/geminiService.ts(152,35): error TS18048: 'response.text' is possibly 'undefined'.
+src/services/geminiService.ts(202,35): error TS18048: 'response.text' is possibly 'undefined'.
+src/services/geminiService.ts(249,35): error TS18048: 'response.text' is possibly 'undefined'.
